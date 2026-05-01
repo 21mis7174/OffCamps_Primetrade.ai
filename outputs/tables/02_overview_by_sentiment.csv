@@ -1,0 +1,6 @@
+fg_label,net_pnl_mean,net_pnl_median,gross_pnl_mean,gross_pnl_median,win_rate_mean,win_rate_median,trade_count_mean,trade_count_median,avg_size_usd_mean,avg_size_usd_median,leverage_median_mean,leverage_median_median,long_short_ratio_mean,long_short_ratio_median
+Extreme Fear,4470.135,162.641,4619.439,218.377,0.33,0.308,133.75,50.5,6773.464,2315.63,0.105,0.028,12.262,0.958
+Fear,5182.061,97.092,5328.818,107.893,0.364,0.315,98.154,26.0,8975.929,1752.677,1.011,0.038,6.807,1.0
+Neutral,3333.9,151.366,3438.619,167.552,0.355,0.321,100.229,29.5,6963.695,1704.405,0.183,0.046,5.992,0.853
+Greed,3220.726,140.232,3318.101,158.215,0.344,0.289,77.628,25.0,6427.867,2052.535,1.012,0.066,5.437,0.802
+Extreme Greed,5110.534,362.829,5161.923,418.32,0.386,0.357,76.03,31.5,5371.637,2003.48,1.155,0.085,5.431,0.797
